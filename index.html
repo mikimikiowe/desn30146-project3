@@ -197,6 +197,36 @@ h2 { letter-spacing: .01em; }
   cursor: pointer;
   transition: transform .25s ease, box-shadow .25s ease;
 }
+/* Project 2 description matches the Module 3 description size */
+#Project2 p { font-size: 18px; }
+
+/* final prototype: YouTube Short, vertical, fits on one screen */
+.short-wrap {
+  aspect-ratio: 9 / 16;
+  height: min(75vh, 640px);
+  max-width: 100%;
+  margin: 24px auto 0;
+}
+.short-wrap iframe {
+  width: 100%;
+  height: 100%;
+  border: 4px solid #fff;
+  border-radius: 18px;
+  box-shadow: 0 10px 30px rgba(20, 10, 60, .35);
+  background: #000;
+}
+.short-caption { text-align: center; max-width: 720px; margin: 16px auto 0; }
+
+/* (unused) final prototype image sizing */
+#Project2 img {
+  display: block;
+  aspect-ratio: 9 / 16;
+  height: min(75vh, 640px);
+  width: auto !important;
+  max-width: 100%;
+  margin: 24px auto 0;
+}
+
 .grid img:hover, #Project2 img:hover {
   transform: translateY(-6px) rotate(-1deg);
   box-shadow: 0 16px 40px rgba(201, 184, 255, .35);
@@ -227,9 +257,9 @@ h2 { letter-spacing: .01em; }
 }
 #img01 {
   width: auto;
-  height: auto;
+  height: 75vh;
   max-width: 100%;
-  max-height: 75vh;
+  object-fit: contain;
   border: 4px solid #fff;
   border-radius: 18px;
   box-shadow: 0 20px 60px rgba(10, 5, 40, .5);
@@ -415,9 +445,12 @@ h2 { letter-spacing: .01em; }
     <h1 class="w3-xxxlarge w3-text-red"><b>Project 2</b></h1>
     <hr style="width:50px;border:5px solid red" class="w3-round">
     <h2>Project 3 Final Prototype</h2>
-    <p>PLACEHOLDER TEXT, put a description here or you will lose grades
+    <p>Our final prototype is an interactive installation designed to let anyone, of any age, height or ability, explore the world in their own, stress free way. A Kinect rests in front of the user and tracks their hands, and a projector shows different 3D worlds on the wall! On-screen buttons let people move through the world freely, with the hand steering up, down, left, and right. No touching, controllers or instructions are needed, so visitors of any age or ability can explore a new world with ease!
     </p>
-    <img src="images/final/happy.png" style="width:100%" onclick="onClick(this)" alt="test2Lorem ipsum dolor sit amet, consectetur adipiscing elit">
+    <div class="short-wrap">
+      <iframe src="https://www.youtube.com/embed/oPrmTYxdfKk" title="Mikaela testing the final prototype of our interactive wall installation. Using the controls she can move left, right, up, and down, and without any controls her point of view can freely move forward." loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+    </div>
+    <p class="short-caption">Mikaela testing the final prototype of our interactive wall installation. Using the controls she can move left, right, up, and down, and without any controls her point of view can freely move forward.</p>
   </div>
   
    <!-- Modal for full size images on click-->
